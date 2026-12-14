@@ -1,7 +1,7 @@
 
 ![MasterHead](https://user-images.githubusercontent.com/99876749/204871672-98eeac12-1d33-4f4a-9aa3-c0d820b6d942.gif)
 <h1 align="center">Hi 👋, I'm Sk Sanjida Tanisha</h1>
-<h3 align="center">I'm a passionate Software Engineer and Android Developer.</h3>
+<h3 align="center">I'm a passionate Software Engineer, AI Engineer and Full Stack Developer.</h3>
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sktanisha&label=Profile%20views&color=0e75b6&style=flat" alt="sktanisha" /> </p>
 
